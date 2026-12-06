@@ -83,3 +83,7 @@ For each email: `From`, `To`, `Cc`, `Date`, `Subject`, attachment names and the 
 
 The cost shown covers **input** (reading) only. If you ask for a reply to each
 email, add the output tokens and the instruction prompt repeated in each call.
+
+## License
+
+Released under the [MIT License](LICENSE).
